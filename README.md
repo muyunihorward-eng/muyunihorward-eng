@@ -35,8 +35,6 @@ SQL (PostgreSQL, PostGIS, MySQL), Python (data pipelines, APIs, Flask), data
 validation and QA, Excel and SPSS, QGIS and ArcGIS, technical documentation and
 writing.
 
-Learning next: Dune Analytics and dbt.
-
 ## Contact
 
 muyunihorward@gmail.com
